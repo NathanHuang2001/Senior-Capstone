@@ -1,0 +1,31 @@
+<div class="flex-column collapse collapse-horizontal show px-0" id="sidebar" style="
+    position: fixed;
+    z-index: 100;
+    top: 55px;
+    height: 100%;">
+    <div class="collapse collapse-horizontal show sticky-top" id="sidebarContent">
+        <ul class="nav flex-column w-100" style="min-width: 200px" id="list">
+            <li class="hover item">
+                <a href="/" class="link hover"><i class="fa fa-home"></i> Home </a>
+            </li>
+            <hr class="border-0 w-75 align-self-center m-3" style="background-color: #E8DCCD; height:3px;">
+            {% if user.is_authenticated %}
+                <h6 class="ps-3" style="color:#E8DCCD"> You </h6>
+                <li class="hover item">
+                    <a href="/account" class="link"><i class="fa fa-user"></i> Account </a>
+                </li>
+                <li class="hover item">
+                    <a href="/orderhistory" class="link"><i class="fa fa-history"></i> Order History </a>
+                </li>
+                <li class="hover item">
+                    <a href="/favorite" class="link"><i class="fa fa-bookmark"></i> Saved Products </a>
+                </li>
+                <hr class="border-0 w-75 align-self-center m-3" style="background-color: #E8DCCD; height:3px;">
+                <h6 class="ps-3" style="color:#E8DCCD"> Storefront </h6>
+                <li class="hover item">
+                    <a href="/storefront" class="link"><i class="fa fa-shop"></i> Manage </a>
+                </li>
+            {% endif %}
+        </ul>
+    </div>
+</div>
